@@ -1,0 +1,7 @@
+{
+    "java.project.sourcePaths": [
+        "ali_ark_case/src/test/java",
+        "ali_ark_case/src/main/java",
+        "ali_ark_case"
+    ]
+}
